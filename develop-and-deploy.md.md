@@ -11,10 +11,20 @@
 改为
 
 ```
-<script src="assets/vendor.bundle.js"></script>
-<script src="assets/main.js"></script>
+<script src="http://localhost:9000/assets/vendor.bundle.js"></script>
+<script src="http://localhost:9000/assets/main.js"></script>
 ```
 
++ 启动 `dev-server` 用以热部署react的代码
+```
+npm run dev
+```
+
++ 启动 koa2 接口服务器(也可以用nodemon来启动)
+
+```
+node start.js
+```
 
 
 
