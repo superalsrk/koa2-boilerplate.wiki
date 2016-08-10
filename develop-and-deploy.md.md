@@ -1,5 +1,7 @@
 ## 开发流程
 
+> 注意: 目前修改main.html是一个临时方案, 以后会修改成根据NODE_ENV自动判断引用哪个host的js
+
 开发模式下, webpack-dev-server 会启动另外一个端口(非KOA2的端口) 来提供 js文件
 
 + 将 `src/public/main.html` 里的资源地址由
