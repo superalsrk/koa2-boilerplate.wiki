@@ -30,3 +30,13 @@ node start.js
 
 ## 部署流程
 
++ 确保 `src/public/main.html` 引用的为当前host下的文件
++ 打包
+```
+npm run build
+```
++ 全局安装pm2命令, 使用pm2 来启动程序
+
+```
+pm2 start start.js
+```
