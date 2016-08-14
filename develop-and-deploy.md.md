@@ -13,10 +13,10 @@ $ npm run dev
 使用命令打包React程序
 
 ```
-npm run build
+$ npm run build
 ```
 + 全局安装pm2命令, 使用pm2 来启动程序
 
 ```
-pm2 start start.js
+$ pm2 start start.js --name=koa2-boilerplate
 ```
